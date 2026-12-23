@@ -13,7 +13,7 @@ A full-stack Spotify-inspired web music player built with Python, HTML, CSS, and
 • 🔊 Volume Control: Smooth, adjustable audio volume slider and mute toggle.
 • 🖥️ Fullscreen Mode: Distraction-free fullscreen player experience.
 • 📝 Genius Lyrics Integration: One-click redirect to Genius to read full song lyrics while listening.
-
+• Progress bar seeking (click anywhere on the timeline to jump)
 🛠️ Tech Stack
 
 • Frontend: HTML5, CSS3, Vanilla JavaScript
@@ -34,7 +34,7 @@ Navigate to http://127.0.0.1:5000 (or the local port shown in your terminal).
 
 • [ ] Search bar for filtering tracks and artists
 • [ ] Custom user playlists
-• [ ] Progress bar seeking (click anywhere on the timeline to jump)
+• [ ] More songs and more artists
 • [ ] Mobile-responsive UI improvements
 
 Built with passion, made for music.
